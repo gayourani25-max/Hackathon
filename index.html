@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No Proxy Zone Hackathon - Smart Attendance Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <header class="main-header">
+    <div class="container">
+      <h1>📄 No Proxy Zone Hackathon</h1>
+      <p class="subtitle">Smart Attendance Tracker</p>
+    </div>
+  </header>
+
+ 
+  <section class="hero container">
+    <div class="hero-card">
+      <h2>Welcome to Smart Attendance Tracker</h2>
+      <p>
+        A simple digital system to mark attendance, save records,
+        and reduce proxy attendance in a smart way.
+      </p>
+    </div>
+  </section>
+
+ 
+  <main class="container main-grid">
+
+  
+    <section class="left-panel">
+
+     
+      <div class="card">
+        <h2>👤 Student Identification</h2>
+        <p class="card-text">Enter your details to mark attendance.</p>
+
+        <form class="attendance-form" id="attendanceForm">
+          <div class="form-group">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" placeholder="Enter your name" />
+          </div>
+
+          <div class="form-group">
+            <label for="rollNumber">Roll Number</label>
+            <input type="text" id="rollNumber" placeholder="Enter roll number" />
+          </div>
+
+          <div class="form-group">
+            <label for="className">Class / Section</label>
+            <input type="text" id="className" placeholder="Enter class or section" />
+          </div>
+
+          <button type="button" class="btn-primary" id="markBtn">
+            ✅ Mark Attendance
+          </button>
+        </form>
+      </div>
+
+     
+      <div class="card">
+        <h2> Attendance Status</h2>
+        <div class="status-box">
+          <p><strong>Status:</strong> <span id="statusText">Not Marked Yet</span></p>
+          <p><strong>Date:</strong> <span id="statusDate">DD / MM / YYYY</span></p>
+          <p><strong>Time:</strong> <span id="statusTime">HH : MM : SS</span></p>
+        </div>
+      </div>
+
+    </section>
+
+    
+    <section class="right-panel">
+
+      
+      <div class="card">
+        <h2>Attendance Report</h2>
+        <p class="card-text">Below is the attendance record section.</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>S.No</th>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Class</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="attendanceTable">
+            
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+     
+      <div class="summary-grid">
+        <div class="summary-card">
+          <h3>Total Students</h3>
+          <p id="totalStudents">50</p>
+        </div>
+
+        <div class="summary-card">
+          <h3>Present Today</h3>
+          <p id="presentToday">0</p>
+        </div>
+
+        <div class="summary-card">
+          <h3>Absent Today</h3>
+          <p id="absentToday">50</p>
+        </div>
+
+        <div class="summary-card">
+          <h3>Attendance %</h3>
+          <p id="attendancePercent">0%</p>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+ 
+  <script src="script.js"></script>
+</body>
+</html>
